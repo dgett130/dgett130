@@ -82,30 +82,3 @@
     <img align="center" src="https://img.shields.io/badge/-Diego Gettatelli-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/diego-gettatelli-83663915b/" />
   </a>
 </p>
-
----
-<details>
-<summary><h3>Alcune Statistiche 🤓🤖</h3></summary>
-  <p>La sezione viene aggiornata in automatico ogni giorno alle 00:00</p>
-
-  <!--START_SECTION:waka-->
-
-```txt
-Total Time: 1,278 hrs 28 mins
-
-Java                                     558 hrs 38 mins       ▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱   42.87 %
-SQL                                      137 hrs 55 mins       ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   10.59 %
-TypeScript                               137 hrs 42 mins       ▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   10.57 %
-XML                                      98 hrs 22 mins        ▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   07.55 %
-Markdown                                 73 hrs 9 mins         ▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   05.61 %
-```
-
-<!--END_SECTION:waka-->
-  
-</details>
-
-<!-- <div>
-  
-Visitor Counter: ![Visitor Count](https://profile-counter.glitch.me/dgett130/count.svg)
-
-</div> -->
